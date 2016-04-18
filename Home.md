@@ -2,7 +2,7 @@ Welcome to the iweibo wiki!
 
 ## MVP架构
 
-!(https://github.com/wangwei1121/iweibo/blob/master/iweibo_mvp.png)
+![img](https://github.com/wangwei1121/iweibo/blob/master/iweibo_mvp.png)
 
 ## 开源框架
 1. Retrofit
